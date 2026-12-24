@@ -7,7 +7,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>アンチパターンで学ぶデータ分析 --- 作家の判別を題材に</title>
-<meta name="description" content="文章の特徴から作家を判別する一つの問題を最初から最後まで追いながら、データ分析と機械学習の一通り(数える・比べる・分ける・当てる・疑う)を学ぶ日本語の教科書。ありがちな間違いを実際に実行して数字がどれだけ歪むかを測ってから正す。全385ページ、PDF、CC BY 4.0。marimo教材つき。">
+<meta name="description" content="文章の特徴から作家を判別する一つの問題を最初から最後まで追いながら、データ分析と機械学習の一通り(数える・比べる・分ける・当てる・疑う)を学ぶ日本語の教科書。ありがちな間違いを実際に実行して数字がどれだけ歪むかを測ってから正す。全371ページ、PDF、CC BY 4.0。marimo教材つき。">
 <link rel="canonical" href="https://tkub.github.io/edu/ds/">
 
 <meta property="og:type" content="book">
@@ -15,14 +15,14 @@
 <meta property="og:locale" content="ja_JP">
 <meta property="og:url" content="https://tkub.github.io/edu/ds/">
 <meta property="og:title" content="アンチパターンで学ぶデータ分析 --- 作家の判別を題材に">
-<meta property="og:description" content="近代文学74作品とライトノベル60区間の文体を数値にして、クラスタリング・著者判定・ジャンル判別を行いながら、前処理から評価の落とし穴までを続けて学ぶ教科書。アンチパターン60箇所と定石35箇所を実測つきで示す。全385ページ、CC BY 4.0。">
+<meta property="og:description" content="近代文学74作品とライトノベル60区間の文体を数値にして、クラスタリング・著者判定・ジャンル判別を行いながら、前処理から評価の落とし穴までを続けて学ぶ教科書。アンチパターン59箇所と定石34箇所を実測つきで示す。全371ページ、CC BY 4.0。">
 <meta name="twitter:card" content="summary">
 
 <meta name="citation_title" content="アンチパターンで学ぶデータ分析 --- 作家の判別を題材に">
 <meta name="citation_author" content="久保山哲二">
 <meta name="citation_author" content="Kuboyama, Tetsuji">
 <meta name="citation_author_institution" content="学習院大学">
-<meta name="citation_publication_date" content="2026/12/21">
+<meta name="citation_publication_date" content="2026/12/24">
 <meta name="citation_language" content="ja">
 <meta name="citation_abstract_html_url" content="https://tkub.github.io/edu/ds/">
 <meta name="citation_pdf_url" content="https://tkub.github.io/edu/ds/antipattern-ds.pdf">
@@ -36,9 +36,9 @@
   "alternateName": "Learning Data Analysis from Anti-Patterns: Authorship Attribution as a Running Example",
   "url": "https://tkub.github.io/edu/ds/",
   "bookFormat": "https://schema.org/EBook",
-  "bookEdition": "1.7.0",
-  "datePublished": "2026-12-21",
-  "numberOfPages": 385,
+  "bookEdition": "1.8.0",
+  "datePublished": "2026-12-24",
+  "numberOfPages": 371,
   "inLanguage": "ja",
   "isAccessibleForFree": true,
   "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -172,7 +172,7 @@
     <div class="subtitle">作家の判別を題材に</div>
     <div class="meta">
       久保山哲二(学習院大学計算機センター/大学院人文科学研究科アーカイブズ学専攻)<br>
-      バージョン1.7.0(2026年12月21日)・全385ページ・CC BY 4.0
+      バージョン1.8.0(2026年12月24日)・全371ページ・CC BY 4.0
     </div>
   </div>
 </header>
@@ -181,7 +181,7 @@
   <div class="inner">
 
     <div class="buttons">
-      <a class="btn" href="antipattern-ds.pdf">PDF をダウンロード(1.7.0)</a>
+      <a class="btn" href="antipattern-ds.pdf">PDF をダウンロード(1.8.0)</a>
       <a class="btn secondary" href="antipattern-ds-notebooks.zip">marimo教材(zip)</a>
     </div>
 
@@ -189,7 +189,7 @@
     <p>文章の特徴から作家を判別する、という一つの問題を最初から最後まで追いながら、
     データ分析と機械学習の一通り(数える・比べる・分ける・当てる・疑う)を学ぶ教科書です。
     各章では、ありがちな間違いを実際に実行し、数字がどれだけ歪むかを測ってから正します。
-    アンチパターン60箇所と定石35箇所を巻末に一覧にしてあり、Tips集としても引けます。</p>
+    アンチパターン59箇所と定石34箇所を巻末に一覧にしてあり、Tips集としても引けます。</p>
 
     <p>題材は青空文庫の近代文学8名74作品と、ライトノベル6シリーズ60区間です。
     内容語を使わず、字種の比率・文長の分布・読点の前に来る平仮名という文体の特徴だけを数値にして、
@@ -212,8 +212,8 @@
       <li>第5章 まとまりを見つける --- 階層クラスタリング、k-means、ARI とシルエット</li>
       <li>第6章 次元を減らす --- PCA、バイプロット、MDS、UMAP/t-SNE、スイスロール、超立方体</li>
       <li>第7章 著者を当てる --- kNN、線形モデル、決定木、ランダムフォレスト、勾配ブースティング、特徴重要度と SHAP</li>
-      <li>第8章 正しく測る --- 交差検証、層別化、適合率と再現率、ROC/AUC、較正、信頼区間の読み方、学習曲線</li>
-      <li>第9章 罠を避ける --- データ漏洩6種、n-gram の罠、入れ子交差検証、多重テスト、偏りとばらつき、次元の呪い、生成AIの罠</li>
+      <li>第8章 正しく測る --- 交差検証、層別化、適合率と再現率、ROC/AUC、較正、信頼区間の読み方、学習曲線、偏りとばらつき</li>
+      <li>第9章 罠を避ける --- データ漏洩6種、n-gram の罠、入れ子交差検証、多重テスト、外挿、次元の呪い、生成AIの罠</li>
       <li>第10章 学習された表現と比べる --- 埋め込み、数値の表を受け取るニューラルネットワーク、文章をそのまま受け取る深層モデル</li>
       <li>第11章 ジャンルを分ける --- 1特徴で解ける問題、交絡、閉世界仮定と「該当なし」</li>
       <li>付録 marimo教材の使い方・高次元空間の幾何・不偏性をめぐる補足・参考文献・アンチパターンと定石の一覧・索引</li>
@@ -253,6 +253,8 @@
 
     <h2>改訂履歴</h2>
     <dl class="history">
+      <dt>1.8.0(2026年12月24日)・371ページ</dt>
+      <dd>第6〜9章の構成を見直し、全章の説明を整理。</dd>
       <dt>1.7.0(2026年12月21日)・385ページ</dt>
       <dd>全章の誤りと説明を修正し、図表を追加。</dd>
       <dt>1.5.0(2026年11月16日)・329ページ</dt>
@@ -278,7 +280,7 @@
     出典を表示すれば、複製・再配布・改変・授業や出版での利用を自由に行えます。
     近代文学の本文は<a href="https://www.aozora.gr.jp/">青空文庫</a>に拠ります(すべてパブリックドメイン作品)。</p>
     <pre>久保山哲二『アンチパターンで学ぶデータ分析 --- 作家の判別を題材に』
-バージョン1.7.0、2026年、CC BY 4.0。</pre>
+バージョン1.8.0、2026年、CC BY 4.0。</pre>
 
     <div class="note">
       本書は著者が15年あまり授業で使ってきた教材をもとに、
